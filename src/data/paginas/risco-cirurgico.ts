@@ -21,7 +21,7 @@ export const pagina: Pagina = {
       titulo: "Quando a avaliação pré-operatória é pedida?",
       paragrafos: [
         "Ela costuma ser pedida pelo cirurgião ou pelo anestesista. O cuidado é maior para pessoas idosas, para quem tem doença do coração, pressão alta ou diabetes, e para quem usa remédio que afina o sangue.",
-        "Procure a consulta com alguma antecedência da data da cirurgia. Alguns remédios, como os que afinam o sangue, podem precisar de ajuste dias antes, e essa decisão é feita caso a caso. Por isso, não suspenda nenhum remédio por conta própria.",
+        "O ideal é agendar a avaliação cerca de 15 dias antes da cirurgia. Alguns remédios, como os que afinam o sangue, podem precisar de ajuste dias antes, e essa decisão é feita caso a caso. Por isso, não suspenda nenhum remédio por conta própria.",
         "Em cirurgias de urgência, a diretriz orienta que a avaliação do coração não atrase a operação.",
       ],
     },
@@ -30,6 +30,7 @@ export const pagina: Pagina = {
       paragrafos: [
         "Eu pergunto sobre a sua saúde, os seus remédios e os seus sintomas, e faço o exame físico. Pergunto, por exemplo, se você consegue subir dois lances de escada sem parar, porque isso mostra a sua capacidade física.",
         "Também considero o tipo de cirurgia, já que algumas exigem mais do coração do que outras. Exames como o eletrocardiograma são pedidos conforme a sua história e a cirurgia, e não de rotina para todos.",
+        "Ao final, você recebe um laudo completo para o cirurgião e o anestesista, com a avaliação do coração e as orientações para a cirurgia.",
       ],
     },
     {
@@ -46,7 +47,7 @@ export const pagina: Pagina = {
       paragrafos: [
         "É uma consulta feita antes de começar exercícios regulares, de intensidade moderada a alta, e repetida de tempos em tempos enquanto você treina. O objetivo é encontrar cedo problemas do coração que podem trazer risco durante o esforço.",
         "Pergunto sobre sintomas no exercício e sobre casos de doença do coração ou morte súbita na família. No exame físico, meço a pressão nos dois braços e escuto o coração.",
-        "Conforme a idade, os sintomas e o tipo de esporte, posso pedir exames como o eletrocardiograma e o teste ergométrico (teste de esforço na esteira ou na bicicleta). Ao final, explico o que encontrei e oriento sobre a liberação para atividade física e os cuidados para você.",
+        "Conforme a idade, os sintomas e o tipo de esporte, posso pedir exames como o eletrocardiograma e o teste ergométrico (teste de esforço na esteira ou na bicicleta). Ao final, explico o que encontrei e, conforme a avaliação, entrego o laudo e o atestado para atividade física, com os cuidados para o seu caso.",
       ],
     },
   ],
@@ -76,11 +77,5 @@ export const pagina: Pagina = {
   ],
   mensagemWhatsApp:
     "Olá! Gostaria de agendar uma consulta com a Dra. Vanessa Damin sobre risco cirúrgico ou avaliação pré-esportiva",
-  pendencias: [
-    "Confirmar como entrega o resultado do risco cirúrgico (relatório por escrito para o cirurgião e o anestesista?) e se conversa com a equipe quando necessário.",
-    "Confirmar com quanta antecedência da cirurgia recomenda agendar a avaliação (o texto diz só “com alguma antecedência”).",
-    "Confirmar se emite atestado de aptidão para academia, corrida e competições, para usar a expressão “liberação para atividade física” com segurança.",
-    "O site não cita o teste ergométrico: confirmar se ela só solicita esse exame (como está no texto) ou se também o realiza ou lauda.",
-    "Uma reportagem do Portal Afya (abril de 2026) cita novas recomendações da SBC sobre emergências cardiovasculares no esporte; não encontrei o documento oficial. Conferir se algo muda em relação à diretriz de 2019.",
-  ],
+  revisadoEm: "2026-12-08",
 };

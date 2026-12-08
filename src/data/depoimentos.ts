@@ -26,15 +26,11 @@ export const depoimentos: Depoimento[] = [
 ];
 
 /** Fora do site: "excepcional", "espetacular" e "the best treatment in Brazil" soam como superioridade,
- * e um deles cita o endereço antigo (Clínica Salváro). */
+ * O depoimento que citava a Clínica Salváro (Turvo) foi retirado: ela não atende mais lá (dez/2026). */
 export const outrosDepoimentos: Depoimento[] = [
   {
     author: "Artur Seixas",
     text: "Gostaria de expressar minha profunda gratidão pelo atendimento excepcional que a Dra. Vanessa prestou à minha avó. Sua atenção, empatia e profissionalismo fizeram toda a diferença em um momento delicado para nossa família!",
-  },
-  {
-    author: "Adriana Cadorin",
-    text: "Muito agradável estar em um lugar tranquilo como é a Clínica Salváro e um atendimento espetacular da Dra Vanessa Damin.",
   },
   {
     author: "Frank Melian",

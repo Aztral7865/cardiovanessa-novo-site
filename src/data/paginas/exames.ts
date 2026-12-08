@@ -1,58 +1,72 @@
 import type { Pagina } from "./tipos";
 
+// Exames disponíveis no consultório, confirmados pela Dra. Vanessa em dez/2026.
 export const pagina: Pagina = {
   slug: "exames",
-  rotulo: "ECG, Holter e MAPA",
-  titulo: "Eletrocardiograma, Holter e MAPA: o que são e como se preparar",
-  tituloSeo: "Holter 24h, MAPA e ECG: preparo e laudo em Criciúma",
+  rotulo: "Exames no consultório",
+  titulo: "Exames do coração em Criciúma: Holter, MAPA, ECG e mais",
+  tituloSeo: "Holter, MAPA, ECG e ecocardiograma em Criciúma",
   descricao:
-    "Entenda o eletrocardiograma, o Holter 24 horas e a MAPA 24 horas: para que servem e como se preparar. Laudo com a Dra. Vanessa Damin. Agende sua consulta.",
+    "Holter de 24 horas a 5 dias, MAPA, MRPA, ECG, ecocardiograma, VOP, polissonografia domiciliar e bioimpedância em Criciúma. Agende sua consulta.",
   resumo:
-    "O eletrocardiograma, o Holter 24 horas e a MAPA 24 horas são exames simples, sem agulhas nem cortes. Eles mostram como estão o ritmo do coração e a pressão arterial. Eu solicito esses exames quando são indicados, analiso os resultados e emito o laudo.",
+    "No consultório, na Aura Neurologia, em Criciúma, você faz os principais exames do coração sem precisar ir a outro lugar. São exames simples, sem agulhas nem cortes. Eu peço cada um quando ele ajuda a responder uma dúvida da consulta e explico o resultado junto com a sua história.",
   blocos: [
+    {
+      titulo: "Quais exames estão disponíveis no consultório?",
+      itens: [
+        "Eletrocardiograma (ECG), com laudo.",
+        "Holter, de 24 horas até 5 dias, com laudo.",
+        "MAPA, a monitorização ambulatorial da pressão arterial por 24 horas.",
+        "MRPA, a monitorização residencial da pressão arterial.",
+        "Ecocardiograma transtorácico, o ultrassom do coração.",
+        "VOP, a velocidade de onda de pulso.",
+        "Polissonografia domiciliar, o exame do sono feito em casa.",
+        "Bioimpedância, com laudo médico.",
+      ],
+    },
     {
       titulo: "O que é o eletrocardiograma (ECG)?",
       paragrafos: [
-        "O eletrocardiograma registra a atividade elétrica do coração. Pequenos adesivos, os eletrodos, são colocados no peito, nos braços e nas pernas, e você fica deitado e quieto durante o registro.",
-        "O exame não dói e nenhuma eletricidade entra no corpo. Antes de começar, retire objetos de metal e deixe o celular de lado.",
-        "O ECG mostra o ritmo e a frequência do coração. Também pode mostrar sinais de que uma parte do coração está sobrecarregada, bloqueios na condução elétrica ou um infarto antigo.",
+        "O eletrocardiograma registra a atividade elétrica do coração por alguns segundos. Pequenos adesivos são colocados no peito, nos braços e nas pernas, e você fica deitado e quieto. O exame não dói e nenhuma eletricidade entra no corpo.",
+        "Ele mostra o ritmo e a frequência do coração e pode mostrar sinais de sobrecarga, bloqueios na condução elétrica ou um infarto antigo.",
       ],
     },
     {
       titulo: "Como é o exame Holter?",
       paragrafos: [
-        "O Holter 24 horas é um eletrocardiograma que grava o ritmo do coração por um dia inteiro, enquanto você segue a sua rotina. Os eletrodos ficam colados no peito, ligados a um pequeno gravador preso à cintura ou ao pescoço.",
-        "Ele ajuda a investigar palpitações (o coração que dispara ou parece falhar), desmaios e alterações do ritmo. Também serve para ver o efeito de remédios para o coração.",
+        "O Holter é um eletrocardiograma que grava o ritmo do coração enquanto você segue a sua rotina. Os eletrodos ficam colados no peito, ligados a um pequeno gravador. No consultório, ele pode ficar de 24 horas até 5 dias.",
+        "Ficar mais dias ajuda a flagrar palpitações e tonturas que não acontecem todo dia. O Holter também investiga desmaios e mostra o efeito de remédios para o coração.",
       ],
     },
     {
-      titulo: "O que é a MAPA 24 horas?",
+      titulo: "MAPA e MRPA: qual é a diferença?",
       paragrafos: [
-        "A MAPA (monitorização ambulatorial da pressão arterial) mede a pressão sozinha, várias vezes, durante 24 horas. Um manguito fica no braço, ligado a um pequeno aparelho preso na cintura.",
-        "Ela mostra como a pressão se comporta na rotina e durante o sono. Ajuda a descobrir quem tem a pressão alta só no consultório (o efeito do “avental branco”) ou só fora dele, a ajustar os remédios e a investigar quedas de pressão.",
+        "A MAPA mede a pressão sozinha, várias vezes, durante 24 horas, com um manguito no braço ligado a um pequeno aparelho. Ela mostra como a pressão se comporta na rotina e durante o sono.",
+        "Na MRPA, você mesmo mede a pressão em casa, com um aparelho, de manhã e à noite, por alguns dias. As duas ajudam a descobrir quem tem a pressão alta só no consultório (o efeito do “avental branco”) ou só fora dele, e a ajustar o tratamento.",
       ],
     },
     {
-      titulo: "Como é o preparo para MAPA e Holter?",
+      titulo: "O que é o ecocardiograma?",
       paragrafos: [
-        "As orientações finais são dadas pelo serviço que coloca o aparelho. Em geral, valem estes cuidados:",
+        "É o ultrassom do coração, feito com um aparelho apoiado no peito, como o ultrassom de outras partes do corpo. Ele mostra o tamanho do coração, a força com que ele bombeia o sangue e o funcionamento das valvas, o que ajuda a investigar sopros, falta de ar e inchaço.",
       ],
+    },
+    {
+      titulo: "VOP, polissonografia e bioimpedância: para que servem?",
+      paragrafos: [
+        "A VOP, ou velocidade de onda de pulso, avalia a rigidez das artérias. Artérias mais rígidas são um sinal do envelhecimento dos vasos e ajudam a entender o risco cardiovascular, principalmente em quem tem pressão alta.",
+        "A polissonografia domiciliar é o exame do sono feito em casa, para investigar a apneia do sono. A apneia está ligada à pressão alta difícil de controlar e a arritmias, como a fibrilação atrial.",
+        "A bioimpedância mostra a composição do corpo: gordura, músculo e água. Com o laudo médico, ela ajuda a acompanhar o cardiometabolismo e o peso de forma mais completa do que a balança.",
+      ],
+    },
+    {
+      titulo: "Como se preparar para os exames?",
+      paragrafos: ["Ao agendar, você recebe as orientações do exame. Em geral, valem estes cuidados:"],
       itens: [
-        "Tome banho antes de colocar o aparelho. Durante o exame, não é possível tomar banho nem molhar o equipamento.",
-        "Escolha um dia típico e mantenha a sua rotina. Na MAPA, evite treino físico durante o exame.",
-        "Vá com camisa de manga larga ou sem manga. Para a MAPA, leve um cinto para prender o aparelho.",
+        "Holter e MAPA: tome banho antes, porque não é possível molhar o aparelho durante o exame. Vá com camisa larga e mantenha a sua rotina.",
+        "Anote no diário os horários dos remédios, das refeições, do sono, das atividades e de qualquer sintoma.",
+        "Na MAPA, quando o manguito apertar, deixe o braço parado e relaxado. À noite, não durma sobre esse braço.",
         "Tome os seus remédios como o médico orientou e leve a lista com doses e horários.",
-        "Preencha o diário: anote os horários dos remédios, das refeições, do sono, das atividades e de qualquer sintoma.",
-        "Não desconecte o aparelho nem tire os eletrodos ou o manguito. No Holter, evite ímãs, detectores de metal e cobertor elétrico.",
-        "Na MAPA, quando o manguito apertar, deixe o braço parado e relaxado ao longo do corpo. À noite, não durma sobre esse braço.",
-      ],
-    },
-    {
-      titulo: "Como funciona o laudo?",
-      paragrafos: [
-        "Eu peço o ECG, o Holter ou a MAPA quando eles ajudam a responder uma dúvida da consulta. Depois, analiso o traçado ou as medidas junto com o seu diário e emito o laudo.",
-        "O resultado faz mais sentido quando é lido junto com a sua história. Por isso, conversamos sobre o que ele significa para você.",
-        "O atendimento é particular, mas os seus exames poderão ser feitos pelo seu plano de saúde, e você ainda pode tentar reembolso.",
       ],
     },
   ],
@@ -62,9 +76,9 @@ export const pagina: Pagina = {
       "Você sente o coração disparar, falhar ou bater fora do ritmo.",
       "Você teve um desmaio ou a sensação de que ia desmaiar.",
       "A sua pressão fica alta no consultório e normal em casa, ou o contrário.",
-      "Você trata a pressão alta e quer saber se ela está controlada durante o dia e a noite.",
-      "Você sente tontura ao se levantar ou sintomas que parecem de pressão baixa.",
-      "Você recebeu um ECG, Holter ou MAPA e quer entender o resultado.",
+      "Você ronca alto, acorda cansado ou alguém já notou pausas na sua respiração durante o sono.",
+      "Você tem falta de ar, inchaço nas pernas ou um sopro no coração.",
+      "Você quer acompanhar o peso e o cardiometabolismo com mais precisão.",
     ],
   },
   urgencia:
@@ -81,22 +95,14 @@ export const pagina: Pagina = {
       url: "https://www.scielo.br/j/abc/a/bCSMjJJ39tB9ZKHpsS7j7sz/?lang=pt",
     },
     {
+      nome: "Diretriz Brasileira de Hipertensão Arterial – 2025 (SBC, SBH e SBN). Arq Bras Cardiol. 2025;122(9):e20250624",
+      url: "https://www.scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn/",
+    },
+    {
       nome: "MedlinePlus (Biblioteca Nacional de Medicina dos EUA): Holter heart monitor",
       url: "https://medlineplus.gov/ency/article/003877.htm",
     },
-    {
-      nome: "MedlinePlus (Biblioteca Nacional de Medicina dos EUA): Electrocardiogram",
-      url: "https://medlineplus.gov/ency/article/003868.htm",
-    },
   ],
-  mensagemWhatsApp:
-    "Olá! Gostaria de agendar uma consulta com a Dra. Vanessa Damin sobre exames do coração (ECG, Holter ou MAPA)",
-  pendencias: [
-    "Confirmar quais exames a Dra. Vanessa realiza no consultório (ECG, Holter, MAPA, ecodoppler de carótidas, bioimpedância) e quais só lauda",
-    "Se ela colocar o Holter ou a MAPA no próprio consultório, trocar “o serviço que coloca o aparelho” pelas orientações do consultório.",
-    "Confirmar se faz laudo de exames feitos em outros locais, ou só dos que ela solicita.",
-    "O site diz “ECG, Holter 24h, MAPA e outros”: confirmar quais são os “outros” exames que ela lauda.",
-    "Confirmar se o Holter é só de 24 horas ou também de 48 horas ou mais.",
-    "Não encontrei uma diretriz atual da SBC dedicada ao Holter; as orientações do Holter (banho, ímãs, cobertor elétrico) vêm do MedlinePlus. Conferir se concorda com elas.",
-  ],
+  mensagemWhatsApp: "Olá! Gostaria de agendar um exame ou uma consulta com a Dra. Vanessa Damin",
+  revisadoEm: "2026-12-08",
 };

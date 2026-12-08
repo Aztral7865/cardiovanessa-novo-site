@@ -35,6 +35,10 @@ import Icon from "./Icon.astro";
           </span>
         </li>
         <li class="contact">
+          <span class="contact__label"><Icon name="clock" size={18} />Horário de atendimento</span>
+          <span class="contact__value">{contact.hours.display}</span>
+        </li>
+        <li class="contact">
           <span class="contact__label"><Icon name="mail" size={18} />E-mail</span>
           <span class="contact__value"><a href={`mailto:${contact.email}`}>{contact.email}</a></span>
         </li>

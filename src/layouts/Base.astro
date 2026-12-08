@@ -99,14 +99,25 @@ const jsonLd = {
       hasMap: contact.profileLink,
       geo: { "@type": "GeoCoordinates", latitude: -28.6753485, longitude: -49.3635282 },
       areaServed: { "@type": "City", name: contact.address.city },
+      openingHoursSpecification: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: contact.hours.days.map((d) => `https://schema.org/${d}`),
+        opens: contact.hours.opens,
+        closes: contact.hours.closes,
+      },
       isAcceptingNewPatients: true,
       knowsAbout: areas.filter((a) => a !== laudos).map((a) => a.title),
-      ...(laudos && {
-        availableService: ["Eletrocardiograma (ECG)", "Holter 24h", "MAPA"].map((name) => ({
-          "@type": "MedicalTest",
-          name: `Laudo de ${name}`,
-        })),
-      }),
+      // exames feitos no consultório (confirmados pela Dra. Vanessa em dez/2026)
+      availableService: [
+        "Eletrocardiograma (ECG)",
+        "Holter de 24 horas a 5 dias",
+        "MAPA (monitorização ambulatorial da pressão arterial)",
+        "MRPA (monitorização residencial da pressão arterial)",
+        "Ecocardiograma transtorácico",
+        "VOP (velocidade de onda de pulso)",
+        "Polissonografia domiciliar",
+        "Bioimpedância",
+      ].map((name) => ({ "@type": "MedicalTest", name })),
       ...(hospitalAtual && { hospitalAffiliation: { "@type": "Hospital", name: hospitalAtual } }),
       employee: { "@id": id("medica") },
       identifier: site.registryParts.map((r) => ({ "@type": "PropertyValue", propertyID: r.label, value: r.value })),
@@ -129,7 +140,7 @@ const jsonLd = {
       ],
       hasCredential: site.registryParts.map((r) => ({
         "@type": "EducationalOccupationalCredential",
-        credentialCategory: r.label === "RQE" ? "Registro de Qualificação de Especialista" : "Registro profissional",
+        credentialCategory: r.label.startsWith("RQE") ? "Registro de Qualificação de Especialista" : "Registro profissional",
         name: `${r.label} ${r.value}`,
         ...(r.label.startsWith("CRM") && {
           recognizedBy: { "@type": "Organization", name: "Conselho Regional de Medicina de Santa Catarina" },

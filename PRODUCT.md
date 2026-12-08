@@ -40,7 +40,7 @@ Uma cardiologista que reúne, ao mesmo tempo:
 
 - Canal principal de agendamento: WhatsApp `+55 48 99211-6200` (link `wa.me/5548992116200` com mensagem pré-preenchida).
 - O formulário de contato não tem servidor: ao enviar, monta a mensagem (nome, e-mail, mensagem) e abre o WhatsApp. Essa função deve ser mantida.
-- Endereço (corrigido pelo cliente em nov/2026): consultório na clínica Aura Neurologia, Rua Antônio de Lucca, 148, sala 111 - Pio Corrêa, Criciúma - SC, 88811-503. O link "Como chegar" abre a ficha "Aura Neurologia" no Google Maps.
+- Endereço (corrigido pelo cliente em nov/2026): consultório na clínica Aura Neurologia, Rua Antônio de Lucca, 148, salas 111 e 102 - Pio Corrêa, Criciúma - SC, 88811-503. O link "Como chegar" abre a ficha "Aura Neurologia" no Google Maps.
 - E-mail: dravanessadamin@gmail.com. Instagram: @vanessadamincardiologista.
 - Link para deixar avaliação no Google: `https://g.page/r/CYMbpqRkVXzCEAI/review`.
 - Arquivo de verificação do Google Search Console: `googlec3cbfcb27719cc4b.html` (deve continuar servido na raiz em produção).
@@ -48,7 +48,7 @@ Uma cardiologista que reúne, ao mesmo tempo:
 ## Capabilities and Constraints
 
 - **Todas as informações do site atual estão corretas e não podem ser alteradas**: nomes, CRM/RQE, formação, experiências, áreas de atuação, mitos e verdades, perguntas frequentes, depoimentos, endereço e contatos. O redesenho muda apresentação e estrutura, não fatos.
-- Registro exibido no site: `CRM/SC 20674 – RQE 15969 / RQE 17474`. Especialidade: "Cardiologista e Clínica Médica".
+- Registro exibido no site: `CRM/SC 20674 – Cardiologia RQE 17474 / Clínica Médica RQE 15969` (confirmado em dez/2026). Horário: segunda a sexta, 8h às 18h. Exames no consultório: Holter (24 h a 5 dias), MAPA, MRPA, ECG, VOP, ecocardiograma transtorácico, polissonografia domiciliar e bioimpedância. Especialidade: "Cardiologista e Clínica Médica".
 - Conteúdo: 16 itens em "O que eu trato" (antes "Áreas de atuação", trocado em nov/2026 porque no CFM o termo se refere a título com RQE), 6 mitos/verdades, 6 perguntas frequentes, 3 depoimentos no site (os outros 3 guardados em `outrosDepoimentos`, com link para todas as avaliações no Google), 4 itens de formação, 4 de experiência.
 - A página inicial continua sendo a mesma página única, sem abas e **sem splash screen**; os pacientes navegam por ela como sempre. Desde nov/2026 existem páginas por tema (`src/data/paginas/`, montadas por `src/pages/[slug].astro`), abertas só por links "Saiba mais" em "O que eu trato" e pelo rodapé. Cada texto novo é rascunho até a Dra. Vanessa aprovar (campo `revisadoEm`): rascunhos aparecem no `npm run dev` e na prévia, nunca no site no ar.
 - Prioridade máxima para a experiência no celular; responsivo sem quebras em todas as larguras.

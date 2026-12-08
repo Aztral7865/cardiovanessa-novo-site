@@ -510,6 +510,8 @@ h2 {
 .fields > div {
   display: grid;
   gap: 2px;
+  /* rótulo em cima e número embaixo, alinhados mesmo quando o rótulo ocupa duas linhas */
+  align-content: space-between;
   padding: var(--s-3) var(--s-3) var(--s-3) 0;
 }
 

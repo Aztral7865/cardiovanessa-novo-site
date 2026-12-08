@@ -18,6 +18,13 @@ export const pagina: Pagina = {
       ],
     },
     {
+      titulo: "Como é a primeira consulta?",
+      paragrafos: [
+        "A primeira consulta dura cerca de 1 hora. Esse tempo permite conhecer a sua história com calma, sem pressa.",
+        "Eu olho para você por inteiro, e não só para o coração: a saúde mental, os rins, o fígado e a tireoide também influenciam o risco cardiovascular e entram na avaliação.",
+      ],
+    },
+    {
       titulo: "Quando fazer check-up do coração?",
       paragrafos: [
         "Não existe uma idade única para todos. A diretriz brasileira recomenda calcular o risco cardiovascular dos 30 aos 79 anos em quem ainda não tem doença do coração.",
@@ -33,7 +40,7 @@ export const pagina: Pagina = {
       itens: [
         "Os fatores de risco: pressão alta, diabetes, colesterol, cigarro, peso, falta de atividade física e doença nos rins.",
         "Nas mulheres, também a gravidez e a menopausa: pressão alta ou diabetes na gestação e menopausa precoce aumentam o risco.",
-        "Exames de sangue, como colesterol e glicose, e o eletrocardiograma, quando indicados.",
+        "Exames de sangue, como colesterol e glicose, e o eletrocardiograma, feito no próprio consultório, quando indicados.",
         "O cálculo do seu risco para os próximos 10 anos, com a ferramenta que a diretriz brasileira recomenda (o escore PREVENT).",
       ],
     },
@@ -81,11 +88,5 @@ export const pagina: Pagina = {
     },
   ],
   mensagemWhatsApp: "Olá! Gostaria de agendar uma consulta com a Dra. Vanessa Damin sobre check-up do coração",
-  pendencias: [
-    "Confirmar se o eletrocardiograma pode ser feito no próprio consultório, no dia do check-up, ou se é solicitado para fazer em outro local.",
-    "Confirmar se aprova citar pelo nome o escore PREVENT, a lipoproteína(a) e o escore de cálcio, ou se prefere um texto mais geral sobre exames.",
-    "Confirmar a frase sobre pacientes com 80 anos ou mais (“a avaliação continua importante e é feita caso a caso”).",
-    "Confirmar a orientação sobre jejum para o exame de colesterol (a diretriz de 2025 aceita a coleta sem jejum na avaliação inicial).",
-    "Confirmar se aprova a sugestão de o familiar acompanhar a consulta dos pais.",
-  ],
+  revisadoEm: "2026-12-08",
 };

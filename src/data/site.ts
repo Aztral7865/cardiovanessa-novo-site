@@ -9,11 +9,12 @@ export const site = {
   name: "Dra. Vanessa Damin",
   shortName: "Vanessa Damin",
   specialty: "Cardiologista e Clínica Médica",
-  registry: "CRM/SC 20674 – RQE 15969 / RQE 17474",
+  // confirmado pela Dra. Vanessa (dez/2026): RQE 17474 é de Cardiologia e RQE 15969 de Clínica Médica
+  registry: "CRM/SC 20674 – Cardiologia RQE 17474 / Clínica Médica RQE 15969",
   registryParts: [
     { label: "CRM/SC", value: "20674" },
-    { label: "RQE", value: "15969" },
-    { label: "RQE", value: "17474" },
+    { label: "RQE Cardiologia", value: "17474" },
+    { label: "RQE Clínica Médica", value: "15969" },
   ],
   city: "Criciúma",
   state: "SC",
@@ -47,16 +48,24 @@ export const contact = {
   reviewLink: "https://g.page/r/CYMbpqRkVXzCEAI/review",
   // o mesmo link sem "/review" abre o Perfil da Empresa no Google (Maps), com todas as avaliações
   profileLink: "https://g.page/r/CYMbpqRkVXzCEAI",
+  // horário confirmado pela Dra. Vanessa (dez/2026)
+  hours: {
+    display: "Segunda a sexta, das 8h às 18h",
+    days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    opens: "08:00",
+    closes: "18:00",
+  },
   address: {
     // o consultório fica dentro da clínica Aura Neurologia
     place: "Aura Neurologia",
     street: "Rua Antônio de Lucca, 148",
-    rooms: "sala 111",
+    // corrigido pela Dra. Vanessa (dez/2026): o consultório ocupa as salas 111 e 102
+    rooms: "salas 111 e 102",
     district: "Pio Corrêa",
     city: "Criciúma",
     state: "SC",
     zip: "88811-503",
-    full: "Aura Neurologia, Rua Antônio de Lucca, 148, sala 111 - Pio Corrêa, Criciúma - SC, 88811-503",
+    full: "Aura Neurologia, Rua Antônio de Lucca, 148, salas 111 e 102 - Pio Corrêa, Criciúma - SC, 88811-503",
     // abre a ficha da Aura Neurologia no Google Maps (a busca com nome e rua leva direto ao local)
     maps: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
       "Aura Neurologia, Rua Antônio de Lucca, 148 - Pio Corrêa, Criciúma - SC",

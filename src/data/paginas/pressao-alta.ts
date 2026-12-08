@@ -55,7 +55,7 @@ export const pagina: Pagina = {
       paragrafos: [
         "Na consulta, eu escuto a sua história, revejo os remédios que você usa e as medidas que trouxe de casa. Depois, meço a pressão com a técnica correta e faço o exame físico.",
         "Também avalio o risco do coração como um todo: colesterol, glicose, peso, rins, tabagismo e histórico da família. Quando indicado, peço exames de sangue, eletrocardiograma e, às vezes, investigo causas da pressão alta que podem ser tratadas.",
-        "Para confirmar o diagnóstico ou o controle, posso pedir a MAPA, um aparelho que mede a pressão sozinho por 24 horas, ou a MRPA, com 3 medidas de manhã e 3 à noite, em casa, por 4 a 6 dias. Esses exames mostram se a pressão sobe só no consultório (“avental branco”) ou se fica alta só fora dele (“hipertensão mascarada”).",
+        "Para confirmar o diagnóstico ou o controle, posso pedir a MAPA, um aparelho que mede a pressão sozinho por 24 horas, ou a MRPA, com 3 medidas de manhã e 3 à noite, em casa, por 4 a 6 dias. Os dois exames são feitos no próprio consultório. Esses exames mostram se a pressão sobe só no consultório (“avental branco”) ou se fica alta só fora dele (“hipertensão mascarada”).",
         "No consultório em Criciúma, montamos juntos um plano individualizado, com metas claras e retornos para ajustar o tratamento.",
       ],
     },
@@ -86,13 +86,5 @@ export const pagina: Pagina = {
     },
   ],
   mensagemWhatsApp: "Olá! Gostaria de agendar uma consulta com a Dra. Vanessa Damin sobre pressão alta",
-  pendencias: [
-    "Meta de pressão: o texto segue a diretriz de 2025 (abaixo de 130/80 mmHg para a maioria; em idosos frágeis ou muito idosos, o menor valor bem tolerado). Confirmar se é assim que a senhora orienta.",
-    "Confirmar se quer manter a forma popular (“12 por 8”, “13 por 8”, “14 por 9”) ao lado dos valores em mmHg.",
-    "Confirmar o protocolo da MRPA citado (3 medidas de manhã e 3 à noite, por 4 a 6 dias, conforme a diretriz de medidas de 2023) e se a senhora prefere MAPA ou MRPA na prática.",
-    "Os estágios 1, 2 e 3 da hipertensão ficaram de fora: não consegui ler a tabela da diretriz de 2025. Incluir?",
-    "Sal: mantive o limite de 5 g de sal por dia (2 g de sódio). A diretriz também cita o sal com potássio; deixei de fora porque depende de orientação individual. Incluir?",
-    "Incluí um aviso de urgência (sinais de emergência). Confirmar se quer mantê-lo nesta página.",
-    "Não citei que a senhora faz o laudo de MAPA, para não parecer que o exame é feito no consultório. Quer citar?",
-  ],
+  revisadoEm: "2026-12-08",
 };

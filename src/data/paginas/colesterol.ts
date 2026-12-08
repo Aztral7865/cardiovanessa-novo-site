@@ -44,7 +44,7 @@ export const pagina: Pagina = {
       titulo: "Colesterol, peso e glicose: qual é a relação?",
       paragrafos: [
         "Triglicerídeos altos e HDL baixo costumam andar junto com gordura na barriga, pressão alta e glicose elevada. Esse conjunto é chamado de síndrome metabólica e aumenta o risco do coração.",
-        "Por isso, eu olho para o cardiometabolismo como um todo, e o acompanhamento do peso faz parte do cuidado com o coração. Perder peso costuma melhorar o LDL, os triglicerídeos e o HDL, com um plano feito para cada pessoa.",
+        "Por isso, eu olho para o cardiometabolismo como um todo, e o acompanhamento do peso faz parte do cuidado com o coração. Perder peso costuma melhorar o LDL, os triglicerídeos e o HDL, com um plano feito para cada pessoa. No consultório, a bioimpedância ajuda a acompanhar a gordura e o músculo, e não só o número da balança.",
         "O colesterol alto também pode ser de família, mesmo em quem é magro. Um LDL a partir de 190 mg/dL em adultos já indica risco alto e levanta a suspeita de hipercolesterolemia familiar, uma forma hereditária.",
       ],
     },
@@ -78,12 +78,5 @@ export const pagina: Pagina = {
   ],
   mensagemWhatsApp:
     "Olá! Gostaria de agendar uma consulta com a Dra. Vanessa Damin sobre colesterol e triglicerídeos",
-  pendencias: [
-    "Confirmar se quer publicar as metas de LDL por grupo de risco (diretriz 2025: 115, 100, 70, 50 e 40 mg/dL). As metas de não-HDL (145, 130, 100, 80 e 70 mg/dL) ficaram de fora; incluir?",
-    "Remédios: citei só classes (estatinas, ezetimiba, inibidores de PCSK9 e inclisirana), sem nomes comerciais. Confirmar se está de acordo com a sua prática.",
-    "Lp(a): a diretriz recomenda dosar uma vez na vida, quando o exame estiver disponível. Confirmar se a senhora pede de rotina.",
-    "Cardiometabolismo e emagrecimento: descrever, se quiser, como a senhora conduz o acompanhamento do peso (sem citar remédios nem prometer resultados).",
-    "Atividade física: mantive os 150 minutos por semana da diretriz. Confirmar.",
-    "A triagem em crianças (perfil lipídico entre 9 e 11 anos, ou a partir dos 2 anos se houver risco na família) ficou de fora. Incluir?",
-  ],
+  revisadoEm: "2026-12-08",
 };
