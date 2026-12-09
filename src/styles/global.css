@@ -801,6 +801,7 @@ h2 {
 .menu__contacts {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: var(--s-2) var(--s-5);
 }
 
