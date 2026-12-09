@@ -2840,6 +2840,12 @@ html.m-enter-done .hero[data-enter] .hero__trace {
     transform: none;
   }
 
+  /* com o menu aberto, o botão do próprio menu já agenda: a barra sai de cena
+     e deixa à vista os contatos do rodapé do menu */
+  html.menu-open .actionbar {
+    transform: translateY(105%);
+  }
+
   .actionbar .btn {
     min-height: 48px;
   }
