@@ -8,19 +8,19 @@ const json = src.slice(src.indexOf("{"), src.lastIndexOf("}") + 1);
 const symbol = JSON.parse(json);
 const [vx, vy, vw, vh] = symbol.viewBox.split(" ").map(Number);
 
-const OXBLOOD = "#6B1222";
+const AZUL = "#2F5170";
 
 function tile({ size = 512, radius = 112, width = 0.8 } = {}) {
   const s = (size * width) / vw;
   const tx = (size - vw * s) / 2 - vx * s;
   const ty = (size - vh * s) / 2 - vy * s;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}">
-<defs><linearGradient id="g" x1="0.15" y1="0.1" x2="0.85" y2="0.95"><stop offset="0" stop-color="#F6E3E5"/><stop offset="1" stop-color="#E2B8BE"/></linearGradient></defs>
-<rect width="${size}" height="${size}" rx="${radius}" fill="${OXBLOOD}"/>
+<defs><linearGradient id="g" x1="0.15" y1="0.1" x2="0.85" y2="0.95"><stop offset="0" stop-color="#E4EDF4"/><stop offset="1" stop-color="#BCCFDF"/></linearGradient></defs>
+<rect width="${size}" height="${size}" rx="${radius}" fill="${AZUL}"/>
 <g transform="translate(${tx.toFixed(2)} ${ty.toFixed(2)}) scale(${s.toFixed(4)})">
 <path d="${symbol.ribbon}" fill="url(#g)" fill-rule="evenodd"/>
-<path d="${symbol.fold}" fill="#C38A92" fill-rule="evenodd"/>
-<path d="${symbol.ecg}" fill="#FBF3F2" fill-rule="evenodd"/>
+<path d="${symbol.fold}" fill="#8EAAC2" fill-rule="evenodd"/>
+<path d="${symbol.ecg}" fill="#F3F7FA" fill-rule="evenodd"/>
 </g></svg>`;
 }
 
@@ -39,8 +39,8 @@ const manifest = {
   start_url: "./",
   scope: "./",
   display: "browser",
-  background_color: "#FDFCFC",
-  theme_color: "#FDFCFC",
+  background_color: "#FBFCFD",
+  theme_color: "#FBFCFD",
   icons: [
     { src: "icon-192.png", sizes: "192x192", type: "image/png" },
     { src: "icon-512.png", sizes: "512x512", type: "image/png" },

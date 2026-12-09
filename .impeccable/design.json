@@ -4,29 +4,29 @@
   "title": "Design System: Dra. Vanessa Damin",
   "extensions": {
     "colorMeta": {
-      "oxblood": {
+      "azul": {
         "role": "primary",
-        "displayName": "Bordô Laudo",
-        "canonical": "#6B1222",
-        "tonalRamp": ["#2A060D", "#3E0A14", "#57101C", "#6B1222", "#7D172A", "#A44A5A", "#D9AEB3", "#F4E4E6"]
+        "displayName": "Azul Sereno",
+        "canonical": "#2F5170",
+        "tonalRamp": ["#152A3D", "#1F3A52", "#264461", "#2F5170", "#385E80", "#5E83A3", "#BCCFDF", "#E4EDF4"]
       },
-      "wine": {
+      "azul-escuro": {
         "role": "primary",
-        "displayName": "Vinho Profundo",
-        "canonical": "#3E0A14",
-        "tonalRamp": ["#1C0409", "#2A060D", "#3E0A14", "#4D0D19", "#6B1222", "#9C5964", "#D7B5BA", "#F3E6E8"]
+        "displayName": "Azul Profundo",
+        "canonical": "#1F3A52",
+        "tonalRamp": ["#0F1D2A", "#152A3D", "#1F3A52", "#26445F", "#2F5170", "#5E83A3", "#BCCFDF", "#E4EDF4"]
       },
       "paper": {
         "role": "neutral",
         "displayName": "Papel Térmico",
-        "canonical": "#FDFCFC",
-        "tonalRamp": ["#2B2526", "#5B4E50", "#8C7F81", "#B8ADAF", "#DCD4D5", "#EEE8E9", "#F6F1F1", "#FDFCFC"]
+        "canonical": "#FBFCFD",
+        "tonalRamp": ["#232A31", "#4E5862", "#7F8993", "#ADB6BF", "#D3DBE2", "#E6ECF1", "#EEF3F6", "#FBFCFD"]
       },
       "ink": {
         "role": "neutral",
         "displayName": "Tinta do Traçado",
-        "canonical": "#1F0E12",
-        "tonalRamp": ["#140709", "#1F0E12", "#33232A", "#4C3A3F", "#5B484D", "#8A7A7E", "#C4B9BB", "#EDE7E8"]
+        "canonical": "#142230",
+        "tonalRamp": ["#0B151F", "#142230", "#26333F", "#3A4855", "#4A5866", "#7C8894", "#B9C3CC", "#E7ECF0"]
       }
     },
     "typographyMeta": {
@@ -37,7 +37,7 @@
       "label": { "displayName": "Label", "purpose": "Rótulos de campo de laudo, períodos e notas." }
     },
     "shadows": [
-      { "name": "paper-panel", "value": "0 24px 48px -32px rgb(31 14 18 / 0.35)", "purpose": "Painéis de leitura sobre a grade (resposta do mito, formulário, capítulo)." }
+      { "name": "paper-panel", "value": "0 24px 48px -32px rgb(20 34 48 / 0.35)", "purpose": "Painéis de leitura sobre a grade (resposta do mito, formulário, capítulo)." }
     ],
     "motion": [
       { "name": "ease-out", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Entradas, sublinhados e aberturas de listas." },
@@ -60,7 +60,7 @@
       "refersTo": "button-primary",
       "description": "A única ação dominante: Agendar consulta, abre o WhatsApp.",
       "html": "<a class=\"ds-btn-primary\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>Agendar consulta</a>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 24px; border-radius: 2px; background: #6B1222; color: #FBF3F2; font: 500 16px 'Fira Sans', system-ui, sans-serif; text-decoration: none; transition: background-color 180ms cubic-bezier(.22,1,.36,1), transform 160ms cubic-bezier(.22,1,.36,1); } .ds-btn-primary:hover { background: #7D172A; } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 2px solid #B0223B; outline-offset: 3px; }"
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 24px; border-radius: 2px; background: #2F5170; color: #F3F7FA; font: 500 16px 'Fira Sans', system-ui, sans-serif; text-decoration: none; transition: background-color 180ms cubic-bezier(.22,1,.36,1), transform 160ms cubic-bezier(.22,1,.36,1); } .ds-btn-primary:hover { background: #385E80; } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 2px solid #3D74A8; outline-offset: 3px; }"
     },
     {
       "name": "Ghost Button",
@@ -68,7 +68,7 @@
       "refersTo": "button-ghost",
       "description": "Ações secundárias sobre o papel.",
       "html": "<a class=\"ds-btn-ghost\" href=\"#\">Ver áreas de atuação</a>",
-      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border: 1px solid rgb(31 14 18 / 0.32); border-radius: 2px; color: #1F0E12; font: 500 16px 'Fira Sans', system-ui, sans-serif; text-decoration: none; transition: background-color 180ms, color 180ms; } .ds-btn-ghost:hover { background: #1F0E12; color: #FDFCFC; } .ds-btn-ghost:focus-visible { outline: 2px solid #B0223B; outline-offset: 3px; }"
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border: 1px solid rgb(20 34 48 / 0.32); border-radius: 2px; color: #142230; font: 500 16px 'Fira Sans', system-ui, sans-serif; text-decoration: none; transition: background-color 180ms, color 180ms; } .ds-btn-ghost:hover { background: #142230; color: #FBFCFD; } .ds-btn-ghost:focus-visible { outline: 2px solid #3D74A8; outline-offset: 3px; }"
     },
     {
       "name": "Laudo Fields",
@@ -76,7 +76,7 @@
       "refersTo": "label",
       "description": "Registro profissional impresso como campos de laudo.",
       "html": "<dl class=\"ds-fields\"><div><dt>CRM/SC</dt><dd>20674</dd></div><div><dt>RQE</dt><dd>15969</dd></div><div><dt>RQE</dt><dd>17474</dd></div></dl>",
-      "css": ".ds-fields { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-top: 1px solid rgb(31 14 18 / 0.32); } .ds-fields div { padding: 12px 12px 12px 0; } .ds-fields div + div { padding-left: 12px; border-left: 1px solid rgb(31 14 18 / 0.14); } .ds-fields dt { font: 500 13px 'Fira Sans Extra Condensed', sans-serif; letter-spacing: .04em; color: #5B484D; } .ds-fields dd { margin: 0; font: 500 17px 'Fira Sans', sans-serif; font-variant-numeric: tabular-nums; color: #1F0E12; }"
+      "css": ".ds-fields { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-top: 1px solid rgb(20 34 48 / 0.32); } .ds-fields div { padding: 12px 12px 12px 0; } .ds-fields div + div { padding-left: 12px; border-left: 1px solid rgb(20 34 48 / 0.14); } .ds-fields dt { font: 500 13px 'Fira Sans Extra Condensed', sans-serif; letter-spacing: .04em; color: #4A5866; } .ds-fields dd { margin: 0; font: 500 17px 'Fira Sans', sans-serif; font-variant-numeric: tabular-nums; color: #142230; }"
     },
     {
       "name": "Field",
@@ -84,7 +84,7 @@
       "refersTo": "field",
       "description": "Campo do formulário que monta a mensagem do WhatsApp.",
       "html": "<label class=\"ds-field\"><span>Nome completo</span><input type=\"text\"></label>",
-      "css": ".ds-field { display: grid; gap: 6px; font: 500 15px 'Fira Sans Extra Condensed', sans-serif; color: #4C3A3F; } .ds-field input { min-height: 52px; padding: 12px 14px; border: 1px solid rgb(31 14 18 / 0.32); border-radius: 2px; background: #fff; font: 400 17px 'Fira Sans', sans-serif; color: #1F0E12; } .ds-field input:focus-visible { outline: none; border-color: #6B1222; box-shadow: 0 0 0 3px rgb(107 18 34 / .18); }"
+      "css": ".ds-field { display: grid; gap: 6px; font: 500 15px 'Fira Sans Extra Condensed', sans-serif; color: #3A4855; } .ds-field input { min-height: 52px; padding: 12px 14px; border: 1px solid rgb(20 34 48 / 0.32); border-radius: 2px; background: #fff; font: 400 17px 'Fira Sans', sans-serif; color: #142230; } .ds-field input:focus-visible { outline: none; border-color: #2F5170; box-shadow: 0 0 0 3px rgb(47 81 112 / .18); }"
     },
     {
       "name": "Section Heading",
@@ -92,28 +92,28 @@
       "refersTo": "headline",
       "description": "Título de seção com o pulso de calibração pendurado na margem.",
       "html": "<h2 class=\"ds-h2\">Perguntas frequentes sobre a consulta</h2>",
-      "css": ".ds-h2 { position: relative; margin: 0 0 0 32px; font: 400 40px/1.04 'Fira Sans Extra Condensed', sans-serif; color: #1F0E12; } .ds-h2::before { content: ''; position: absolute; left: -28px; top: .24em; width: 18px; height: 22px; border: 2.4px solid #6B1222; border-bottom: 0; box-sizing: border-box; }"
+      "css": ".ds-h2 { position: relative; margin: 0 0 0 32px; font: 400 40px/1.04 'Fira Sans Extra Condensed', sans-serif; color: #142230; } .ds-h2::before { content: ''; position: absolute; left: -28px; top: .24em; width: 18px; height: 22px; border: 2.4px solid #2F5170; border-bottom: 0; box-sizing: border-box; }"
     }
   ],
   "narrative": {
     "northStar": "O Traçado",
-    "overview": "O site inteiro é um laudo de eletrocardiograma lido com calma. O papel térmico branco com grade milimetrada é o chão da página; o traçado com o pulso de calibração é o fio condutor; os dados são impressos como campos de laudo. O bordô escuro ocupa regiões inteiras, nunca respingos. A densidade é de documento médico: filetes de 1 px, listas em vez de cartões, cantos retos, quase nenhuma sombra. O celular manda.",
+    "overview": "O site inteiro é um laudo de eletrocardiograma lido com calma. O papel térmico branco com grade milimetrada é o chão da página; o traçado com o pulso de calibração é o fio condutor; os dados são impressos como campos de laudo. O azul sereno ocupa regiões inteiras, nunca respingos. A densidade é de documento médico: filetes de 1 px, listas em vez de cartões, cantos retos, quase nenhuma sombra. O celular manda.",
     "keyCharacteristics": [
       "Grade milimetrada sutil (4 px = 1 mm, linha forte a cada 20 px) como fundo das seções claras.",
       "Traçado de ECG em SVG com pulso de calibração, desenhado uma vez.",
-      "Bordô (#6B1222) e vinho (#3E0A14) em faixas de largura total.",
+      "Azul sereno (#2F5170) e azul profundo (#1F3A52) em faixas de largura total.",
       "Campos de laudo: rótulo condensado, valor tabular, filete por cima.",
-      "Uma única ação dominante: Agendar consulta, sempre o mesmo bloco bordô."
+      "Uma única ação dominante: Agendar consulta, sempre o mesmo bloco azul."
     ],
     "rules": [
-      { "name": "The One Hue Rule", "body": "Nenhuma cor própria fora da família bordô. Marcas de terceiros aparecem em monocromático.", "section": "colors" },
-      { "name": "The Whole Band Rule", "body": "O bordô entra em regiões inteiras ou em pequenos sinais funcionais; nunca como gradiente, brilho ou fundo de cartão.", "section": "colors" },
+      { "name": "The One Hue Rule", "body": "Nenhuma cor própria fora da família azul. Marcas de terceiros aparecem em monocromático.", "section": "colors" },
+      { "name": "The Whole Band Rule", "body": "O azul entra em regiões inteiras ou em pequenos sinais funcionais; nunca como gradiente, brilho ou fundo de cartão.", "section": "colors" },
       { "name": "The Tabular Rule", "body": "Todo número que é registro ou data usa algarismos tabulares.", "section": "typography" },
       { "name": "The No Heavy Display Rule", "body": "Títulos em peso 400; tamanho e compressão fazem a hierarquia.", "section": "typography" },
       { "name": "The Printed Paper Rule", "body": "Nada de vidro, desfoque ou brilho; o mundo é papel impresso.", "section": "elevation" }
     ],
     "dos": [
-      "Do usar Agendar consulta com o mesmo bloco bordô em toda a página.",
+      "Do usar Agendar consulta com o mesmo bloco azul em toda a página.",
       "Do manter a grade milimetrada sutil como fundo das seções claras, com só a linha forte no celular.",
       "Do imprimir registros e datas como campos de laudo, com algarismos tabulares.",
       "Do usar as fotografias reais da Dra. Vanessa, uma por lugar, sem legendas.",

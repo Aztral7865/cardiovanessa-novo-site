@@ -1,5 +1,5 @@
 ---
-// Símbolo vetorizado (coração em fita + ECG). `tone`: "color" sobre papel, "inverse" sobre bordô.
+// Símbolo vetorizado (coração em fita + ECG). `tone`: "color" sobre papel, "inverse" sobre o azul.
 import { symbol } from "../data/symbol";
 
 interface Props {
@@ -14,8 +14,8 @@ const { tone = "color", class: className, title, id } = Astro.props;
 const gid = `sym-${id}`;
 const palette =
   tone === "inverse"
-    ? { a: "#F6E3E5", b: "#E2B8BE", fold: "#C38A92", ecg: "#FBF3F2" }
-    : { a: "#A21F37", b: "#5C0E1D", fold: "#3A0812", ecg: "#1F0E12" };
+    ? { a: "#E4EDF4", b: "#BCCFDF", fold: "#8EAAC2", ecg: "#F3F7FA" }
+    : { a: "#4A7AA3", b: "#2A4A68", fold: "#1B3249", ecg: "#142230" };
 ---
 
 <svg

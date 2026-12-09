@@ -1,35 +1,35 @@
 /* ==========================================================================
    O Traçado — sistema visual do site da Dra. Vanessa Damin
-   Papel térmico com grade milimetrada (4 px = 1 mm), tinta vinho quase preta,
-   bordô em regiões inteiras, campos de laudo e botões em bloco.
+   Papel térmico com grade milimetrada (4 px = 1 mm), tinta azul-marinho quase preta,
+   azul sereno em regiões inteiras, campos de laudo e botões em bloco.
    ========================================================================== */
 
 :root {
   /* papel e tinta */
-  --paper: #fdfcfc;
-  --paper-2: #f6f1f1;
-  --ink: #1f0e12;
-  --ink-2: #4c3a3f;
-  --ink-3: #5b484d;
-  --line: rgb(31 14 18 / 0.14);
-  --line-strong: rgb(31 14 18 / 0.32);
+  --paper: #fbfcfd;
+  --paper-2: #eef3f6;
+  --ink: #142230;
+  --ink-2: #3a4855;
+  --ink-3: #4a5866;
+  --line: rgb(20 34 48 / 0.14);
+  --line-strong: rgb(20 34 48 / 0.32);
 
-  /* bordô */
-  --oxblood: #6b1222;
-  --oxblood-hover: #7d172a;
-  --oxblood-press: #57101c;
-  --wine: #3e0a14;
-  --wine-2: #4d0d19;
-  --on-dark: #fbf3f2;
-  --on-dark-2: #e6cdd0;
-  --on-dark-line: rgb(251 243 242 / 0.22);
-  --focus: #b0223b;
+  /* azul sereno */
+  --azul: #2f5170;
+  --azul-hover: #385e80;
+  --azul-press: #264461;
+  --azul-escuro: #1f3a52;
+  --azul-escuro-2: #26445f;
+  --on-dark: #f3f7fa;
+  --on-dark-2: #c8d7e3;
+  --on-dark-line: rgb(243 247 250 / 0.22);
+  --focus: #3d74a8;
 
   /* grade do papel de ECG */
-  --grid-minor: rgb(107 18 34 / 0.028);
-  --grid-major: rgb(107 18 34 / 0.072);
-  --grid-minor-dark: rgb(251 243 242 / 0.045);
-  --grid-major-dark: rgb(251 243 242 / 0.1);
+  --grid-minor: rgb(47 81 112 / 0.028);
+  --grid-major: rgb(47 81 112 / 0.072);
+  --grid-minor-dark: rgb(243 247 250 / 0.045);
+  --grid-major-dark: rgb(243 247 250 / 0.1);
 
   /* tipos */
   --font-text: var(--font-sans), system-ui, sans-serif;
@@ -77,7 +77,7 @@
   --bg: var(--paper);
   --surface: var(--paper-2);
   --muted: var(--ink-3);
-  --accent: var(--oxblood);
+  --accent: var(--azul);
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
@@ -134,8 +134,8 @@ html {
   scroll-behavior: auto;
   background: var(--paper);
   color: var(--ink);
-  accent-color: var(--oxblood);
-  scrollbar-color: rgb(107 18 34 / 0.45) var(--paper-2);
+  accent-color: var(--azul);
+  scrollbar-color: rgb(47 81 112 / 0.45) var(--paper-2);
 }
 
 body {
@@ -153,7 +153,7 @@ body {
 }
 
 ::selection {
-  background: var(--oxblood);
+  background: var(--azul);
   color: var(--on-dark);
 }
 
@@ -305,12 +305,12 @@ footer.closing {
 }
 
 .band {
-  background-color: var(--oxblood);
+  background-color: var(--azul);
   color: var(--on-dark);
 }
 
-.band--wine {
-  background-color: var(--wine);
+.band--azul-escuro {
+  background-color: var(--azul-escuro);
 }
 
 /* ---------- tipografia ----------------------------------------------------- */
@@ -340,7 +340,7 @@ h2 {
   width: 64px;
   height: 16px;
   margin-top: var(--s-3);
-  background: var(--oxblood);
+  background: var(--azul);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 16'%3E%3Cpath d='M0 11H14L17 8.5L20 11H24L25.5 13L28.5 1.5L31.5 14.5L33.5 11H38L42 7L45 11H64' fill='none' stroke='black' stroke-width='2' stroke-miterlimit='2.5'/%3E%3C/svg%3E")
     left center / 100% 100% no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 16'%3E%3Cpath d='M0 11H14L17 8.5L20 11H24L25.5 13L28.5 1.5L31.5 14.5L33.5 11H38L42 7L45 11H64' fill='none' stroke='black' stroke-width='2' stroke-miterlimit='2.5'/%3E%3C/svg%3E")
@@ -374,7 +374,7 @@ h2 {
 /* ---------- botões --------------------------------------------------------- */
 
 .btn {
-  --btn-bg: var(--oxblood);
+  --btn-bg: var(--azul);
   --btn-ink: var(--on-dark);
   --btn-line: transparent;
   display: inline-flex;
@@ -422,13 +422,13 @@ h2 {
 
 .btn--paper {
   --btn-bg: var(--on-dark);
-  --btn-ink: var(--wine);
+  --btn-ink: var(--azul-escuro);
 }
 
 .btn--ghost-dark {
   --btn-bg: transparent;
   --btn-ink: var(--on-dark);
-  --btn-line: rgb(251 243 242 / 0.4);
+  --btn-line: rgb(243 247 250 / 0.4);
 }
 
 .btn--block {
@@ -441,7 +441,7 @@ h2 {
 
 @media (hover: hover) and (pointer: fine) {
   .btn:hover {
-    --btn-bg: var(--oxblood-hover);
+    --btn-bg: var(--azul-hover);
   }
 
   .btn--ghost:hover {
@@ -456,7 +456,7 @@ h2 {
 
   .btn--ghost-dark:hover {
     --btn-bg: var(--on-dark);
-    --btn-ink: var(--wine);
+    --btn-ink: var(--azul-escuro);
     --btn-line: var(--on-dark);
   }
 
@@ -543,7 +543,7 @@ h2 {
   z-index: 50;
   inset: 0 0 auto;
   height: var(--nav);
-  background: rgb(253 252 252 / 0.97);
+  background: rgb(251 252 253 / 0.97);
 }
 
 .nav__bar {
@@ -647,11 +647,11 @@ h2 {
 }
 
 .nav__trace .trace-rest {
-  stroke: rgb(31 14 18 / 0.16);
+  stroke: rgb(20 34 48 / 0.16);
 }
 
 .nav__trace .trace-done {
-  stroke: var(--oxblood);
+  stroke: var(--azul);
   clip-path: inset(0 calc(100% - var(--p, 0%)) 0 0);
 }
 
@@ -681,7 +681,7 @@ h2 {
     right: 0;
     bottom: 8px;
     height: 1px;
-    background: var(--oxblood);
+    background: var(--azul);
     transform: scaleX(0);
     transform-origin: left center;
     transition: transform 260ms var(--ease-out);
@@ -783,7 +783,7 @@ h2 {
   min-width: 2ch;
   font-family: var(--font-text);
   font-size: var(--t-small);
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .menu.is-open .menu__list a {
@@ -886,7 +886,7 @@ html.menu-open {
 }
 
 .hero__pre {
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .hero__cat {
@@ -1229,13 +1229,13 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   object-fit: cover;
 }
 
-/* o filete bordô sob a foto é a borda do laudo de cada capítulo */
+/* o filete azul sob a foto é a borda do laudo de cada capítulo */
 .chapter__body {
   display: grid;
   align-content: start;
   gap: var(--s-3);
   padding-top: var(--s-4);
-  border-top: 3px solid var(--oxblood);
+  border-top: 3px solid var(--azul);
 }
 
 .chapter h3 {
@@ -1263,7 +1263,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   font-weight: 500;
   font-size: var(--t-label);
   letter-spacing: 0.04em;
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .traj-items__title {
@@ -1362,7 +1362,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 .area summary .icon {
   flex: none;
-  color: var(--oxblood);
+  color: var(--azul);
   transition: transform 200ms var(--ease-out);
 }
 
@@ -1379,7 +1379,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 @media (hover: hover) and (pointer: fine) {
   .area summary:hover {
-    color: var(--oxblood);
+    color: var(--azul);
   }
 }
 
@@ -1425,7 +1425,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 }
 
 /* ==========================================================================
-   Depoimentos (faixa bordô)
+   Depoimentos (faixa azul)
    ========================================================================== */
 
 /* com três depoimentos (uma fileira no computador), a faixa tem a altura do conteúdo */
@@ -1636,7 +1636,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 .mito__q .icon {
   flex: none;
-  color: var(--oxblood);
+  color: var(--azul);
   transition: transform 200ms var(--ease-out);
 }
 
@@ -1680,7 +1680,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   font-size: 15px;
   letter-spacing: 0.04em;
   line-height: 1.2;
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .verdict--verdade {
@@ -1696,7 +1696,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 @media (hover: hover) and (pointer: fine) {
   .mito__q:hover {
-    color: var(--oxblood);
+    color: var(--azul);
   }
 }
 
@@ -1735,7 +1735,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   }
 
   .mito__q[aria-expanded="true"] {
-    color: var(--oxblood);
+    color: var(--azul);
   }
 
   .mito__q[aria-expanded="true"] .mito__arrow {
@@ -1748,9 +1748,9 @@ html.m-enter-done .hero[data-enter] .hero__trace {
     grid-row: 1 / span 6;
     padding: var(--s-6);
     border: 0;
-    border-top: 3px solid var(--oxblood);
+    border-top: 3px solid var(--azul);
     background: var(--paper);
-    box-shadow: 0 24px 48px -32px rgb(31 14 18 / 0.35);
+    box-shadow: 0 24px 48px -32px rgb(20 34 48 / 0.35);
   }
 
   .mito__a p {
@@ -1817,7 +1817,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 .faq summary .icon {
   flex: none;
-  color: var(--oxblood);
+  color: var(--azul);
   transition: transform 200ms var(--ease-out);
 }
 
@@ -1839,7 +1839,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 @media (hover: hover) and (pointer: fine) {
   .faq summary:hover {
-    color: var(--oxblood);
+    color: var(--azul);
   }
 }
 
@@ -1952,7 +1952,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 .contact__label .icon,
 .contact__label .brand-icon {
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .contact__value {
@@ -1990,7 +1990,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   min-height: 44px;
   font-weight: 500;
   font-size: 15px;
-  color: var(--oxblood);
+  color: var(--azul);
   text-decoration: none;
 }
 
@@ -2014,8 +2014,8 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   gap: var(--s-5);
   padding: var(--s-6) var(--s-5);
   background: var(--paper);
-  border-top: 3px solid var(--oxblood);
-  box-shadow: 0 24px 48px -36px rgb(31 14 18 / 0.4);
+  border-top: 3px solid var(--azul);
+  box-shadow: 0 24px 48px -36px rgb(20 34 48 / 0.4);
 }
 
 .form__title {
@@ -2070,15 +2070,15 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 @media (hover: hover) and (pointer: fine) {
   .field input:hover,
   .field textarea:hover {
-    border-color: rgb(31 14 18 / 0.5);
+    border-color: rgb(20 34 48 / 0.5);
   }
 }
 
 .field input:focus-visible,
 .field textarea:focus-visible {
   outline: none;
-  border-color: var(--oxblood);
-  box-shadow: 0 0 0 3px rgb(107 18 34 / 0.18);
+  border-color: var(--azul);
+  box-shadow: 0 0 0 3px rgb(47 81 112 / 0.18);
 }
 
 .field [aria-invalid="true"] {
@@ -2298,9 +2298,9 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   }
 }
 
-/* o botão de agendar no rodapé é o mesmo bloco bordô da página */
+/* o botão de agendar no rodapé é o mesmo bloco azul da página */
 .btn--on-dark {
-  --btn-bg: var(--oxblood);
+  --btn-bg: var(--azul);
   --btn-ink: var(--on-dark);
 }
 
@@ -2314,7 +2314,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   gap: var(--s-2);
   min-height: 44px;
   margin: calc(-1 * var(--s-2)) 0 var(--s-3);
-  color: var(--oxblood);
+  color: var(--azul);
   font-weight: 500;
   font-size: 15.5px;
   text-decoration: none;
@@ -2372,7 +2372,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   display: grid;
   gap: var(--s-2);
   padding: var(--s-4);
-  border: 1px dashed var(--oxblood);
+  border: 1px dashed var(--azul);
   background: var(--paper-2);
   font-size: 15px;
   line-height: 1.5;
@@ -2381,17 +2381,17 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 .pg-draft strong {
   font-weight: 500;
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .pg-draft a {
-  color: var(--oxblood);
+  color: var(--azul);
   font-weight: 500;
 }
 
 .pg-draft h2 {
   font-size: 21px;
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .pg-draft ul {
@@ -2519,15 +2519,15 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   top: 0.78em;
   width: 12px;
   height: 2px;
-  background: var(--oxblood);
+  background: var(--azul);
 }
 
-/* "quando procurar": o mesmo filete bordô dos capítulos da trajetória */
+/* "quando procurar": o mesmo filete azul dos capítulos da trajetória */
 .pg-laudo {
   display: grid;
   gap: var(--s-4);
   padding-top: var(--s-4);
-  border-top: 3px solid var(--oxblood);
+  border-top: 3px solid var(--azul);
 }
 
 .pg-list--laudo {
@@ -2552,13 +2552,13 @@ html.m-enter-done .hero[data-enter] .hero__trace {
   align-items: start;
   padding: var(--s-4);
   background: var(--paper-2);
-  border-left: 3px solid var(--oxblood);
+  border-left: 3px solid var(--azul);
   font-size: 16px;
   line-height: 1.55;
 }
 
 .pg-urgent .icon {
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .pg-urgent strong {
@@ -2616,7 +2616,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 .pg-aside__where .icon {
   margin-top: 2px;
-  color: var(--oxblood);
+  color: var(--azul);
 }
 
 .pg-aside__about {
@@ -2672,13 +2672,13 @@ html.m-enter-done .hero[data-enter] .hero__trace {
 
 .pg-related .icon {
   flex: none;
-  color: var(--oxblood);
+  color: var(--azul);
   transition: transform 220ms var(--ease-out);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .pg-related a:hover {
-    color: var(--oxblood);
+    color: var(--azul);
   }
 
   .pg-related a:hover .icon {
@@ -2830,7 +2830,7 @@ html.m-enter-done .hero[data-enter] .hero__trace {
     right: 0;
     bottom: 0;
     padding: 8px var(--gut) calc(8px + env(safe-area-inset-bottom, 0px));
-    background: rgb(253 252 252 / 0.98);
+    background: rgb(251 252 253 / 0.98);
     box-shadow: 0 -1px 0 var(--line);
     transform: translateY(105%);
     transition: transform 320ms var(--ease-out);
