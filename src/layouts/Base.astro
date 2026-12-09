@@ -186,6 +186,32 @@ const jsonLd = {
     <Font cssVariable="--font-sans" preload />
     <Font cssVariable="--font-condensed" preload />
 
+    {
+      caminho === "" && (
+        <script is:inline>
+          // links do site antigo (ex.: #about, #contact-section) levam à seção equivalente
+          (function () {
+            var antigos = { hero: "topo", about: "sobre", "education-experience": "trajetoria", specialties: "atuacao", testimonials: "depoimentos", myths: "mitos", faq: "perguntas", contact: "contato" };
+            function ir() {
+              var novo = antigos[decodeURIComponent(location.hash.slice(1)).replace(/-section$/, "")];
+              if (!novo) return;
+              history.replaceState(null, "", location.pathname + location.search + "#" + novo);
+              var rolar = function () {
+                var alvo = document.getElementById(novo);
+                if (alvo) alvo.scrollIntoView();
+              };
+              if (document.readyState === "complete") rolar();
+              else {
+                document.addEventListener("DOMContentLoaded", rolar);
+                addEventListener("load", rolar);
+              }
+            }
+            ir();
+            addEventListener("hashchange", ir);
+          })();
+        </script>
+      )
+    }
     <script is:inline>
       document.documentElement.classList.add("m-enter");
       setTimeout(() => document.documentElement.classList.add("m-enter-done"), 2200);
