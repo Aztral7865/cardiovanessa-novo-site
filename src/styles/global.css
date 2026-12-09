@@ -44,7 +44,7 @@
   --t-lead: 18px;
   --t-h3: 22px;
   --t-h2: 34px;
-  --t-name: clamp(32px, 10.4vw, 60px);
+  --t-name: clamp(28px, 9vw, 52px);
 
   /* espaços */
   --s-1: 4px;
@@ -93,7 +93,7 @@
   :root {
     --gut: 48px;
     --t-h2: 40px;
-    --t-name: clamp(36px, 5.2vw, 60px);
+    --t-name: clamp(32px, 4.6vw, 52px);
     --padt: 128px;
     --padb: 72px;
     --gap: 24px;
@@ -107,7 +107,7 @@
     --t-lead: 20px;
     --t-h3: 26px;
     --t-h2: 48px;
-    --t-name: clamp(56px, 5.6vw, 88px);
+    --t-name: clamp(48px, 4.8vw, 76px);
     --padt: 120px;
     --padb: 72px;
   }
